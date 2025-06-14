@@ -1,0 +1,7 @@
+:concurrency: 5
+
+:schedule:
+  :load_from: config/sidekiq/schedule.yml
+
+:queues:
+  - default

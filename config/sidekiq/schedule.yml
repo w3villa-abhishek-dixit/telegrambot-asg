@@ -1,0 +1,4 @@
+# config/sidekiq/schedule.yml
+send_telegram_quiz:
+  cron: "* * * * *"  # Every 1 minute
+  class: SendTelegramQuizJob
